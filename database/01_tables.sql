@@ -1,7 +1,7 @@
 -- Creates the database and tables. Run this first.
-IF DB_ID('IncidentLogbook') IS NULL CREATE DATABASE IncidentLogbook;
+IF DB_ID('IncidentLog') IS NULL CREATE DATABASE IncidentLog;
 GO
-USE IncidentLogbook;
+USE IncidentLog;
 GO
 CREATE TABLE dbo.Institution (
     InstitutionId int IDENTITY PRIMARY KEY,

@@ -14,6 +14,6 @@
     <PackageReference Include="Deque.AxeCore.Playwright" Version="4.*" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="../../src/IncidentLogbook/IncidentLogbook.csproj" />
+    <ProjectReference Include="../../src/IncidentLog/IncidentLog.csproj" />
   </ItemGroup>
 </Project>

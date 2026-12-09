@@ -4,7 +4,7 @@ SSIS moves data from a file into the database. You build this one by hand, which
 
 1. In Visual Studio, install the extension **SQL Server Integration Services Projects**.
 2. Create a new **Integration Services Project** inside the `etl` folder.
-3. Add an **OLE DB connection** to the `IncidentLogbook` database on `localhost`.
+3. Add an **OLE DB connection** to the `IncidentLog` database on `localhost`.
 4. Add a **Flat File connection** to `etl/incidents.csv`. Tick "column names in the first row".
    Under Advanced, set the text widths: Institution 100, Category 50, OccurredOn 30, Status 20, Summary 400.
 5. On **Control Flow**, add three steps and connect them in this order:

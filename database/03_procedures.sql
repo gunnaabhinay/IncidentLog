@@ -1,5 +1,5 @@
 -- Stored procedures used by the app, the reports and the import.
-USE IncidentLogbook;
+USE IncidentLog;
 GO
 CREATE OR ALTER PROCEDURE dbo.SearchIncidents
     @InstitutionId int, @From date, @To date

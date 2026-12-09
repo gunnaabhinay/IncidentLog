@@ -1,5 +1,5 @@
 -- Adds made-up data. Never load real data into this project.
-USE IncidentLogbook;
+USE IncidentLog;
 GO
 INSERT dbo.Institution (Name) VALUES (N'North Facility'),(N'South Facility'),(N'East Facility'),(N'West Facility'),(N'Central Facility');
 INSERT dbo.Category (Name) VALUES (N'Maintenance'),(N'Medical'),(N'Safety'),(N'Visitor');

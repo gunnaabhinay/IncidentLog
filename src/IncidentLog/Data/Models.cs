@@ -1,5 +1,5 @@
 using System.ComponentModel.DataAnnotations;
-namespace IncidentLogbook.Data;
+namespace IncidentLog.Data;
 
 public record IncidentRow(int IncidentId, DateTime OccurredOn, string Category, string Status, string Summary);
 

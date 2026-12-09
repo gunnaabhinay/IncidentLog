@@ -1,5 +1,5 @@
 -- The before-and-after demo. In SSMS turn on "Include Actual Execution Plan" (Ctrl+M).
-USE IncidentLogbook;
+USE IncidentLog;
 GO
 DROP INDEX IF EXISTS IX_Incident_Institution_Date ON dbo.Incident;
 GO

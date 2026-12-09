@@ -1,6 +1,6 @@
 using System.Data;
 using Microsoft.Data.SqlClient;
-namespace IncidentLogbook.Data;
+namespace IncidentLog.Data;
 
 public interface IIncidentStore
 {
@@ -14,7 +14,7 @@ public class SqlIncidentStore(IConfiguration config) : IIncidentStore
 {
     private async Task<SqlCommand> CommandAsync(string procedure)
     {
-        var connection = new SqlConnection(config.GetConnectionString("Logbook"));
+        var connection = new SqlConnection(config.GetConnectionString("IncidentLog"));
         await connection.OpenAsync();
         return new SqlCommand(procedure, connection) { CommandType = CommandType.StoredProcedure };
     }

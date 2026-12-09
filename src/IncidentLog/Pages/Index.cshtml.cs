@@ -1,7 +1,7 @@
-using IncidentLogbook.Data;
+using IncidentLog.Data;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-namespace IncidentLogbook.Pages;
+namespace IncidentLog.Pages;
 
 public class IndexModel(IIncidentStore store) : PageModel
 {

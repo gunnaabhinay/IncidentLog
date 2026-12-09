@@ -1,4 +1,4 @@
-# Incident Logbook
+# IncidentLog
 
 A small demo app that records incidents at facilities. **All data is made up.**
 
@@ -30,7 +30,7 @@ Write down the "logical reads" before and after. Fewer reads means less work for
 
 **3. App.** In a terminal in this folder:
 
-    dotnet run --project src/IncidentLogbook
+    dotnet run --project src/IncidentLog
 
 Open http://localhost:5080. Sign in as Editor (can change data) or Viewer (can only read).
 
@@ -41,7 +41,7 @@ Open http://localhost:5080. Sign in as Editor (can change data) or Viewer (can o
 **6. Accessibility tests.**
 
     dotnet build
-    pwsh tests/IncidentLogbook.Tests/bin/Debug/net10.0/playwright.ps1 install chromium
+    pwsh tests/IncidentLog.Tests/bin/Debug/net10.0/playwright.ps1 install chromium
     dotnet test
 
 (`pwsh` is PowerShell 7. These tests use fake data, so SQL Server is not needed.)

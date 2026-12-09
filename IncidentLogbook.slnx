@@ -1,8 +1,0 @@
-<Solution>
-  <Folder Name="/src/">
-    <Project Path="src/IncidentLogbook/IncidentLogbook.csproj" />
-  </Folder>
-  <Folder Name="/tests/">
-    <Project Path="tests/IncidentLogbook.Tests/IncidentLogbook.Tests.csproj" />
-  </Folder>
-</Solution>
