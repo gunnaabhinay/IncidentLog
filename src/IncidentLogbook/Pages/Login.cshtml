@@ -1,0 +1,9 @@
+@page
+@model LoginModel
+@{ ViewData["Title"] = "Choose a role"; }
+<h1>Choose a role</h1>
+<p>This is a demo sign-in with no password. It works only on a developer machine.</p>
+<form method="post">
+    <button class="btn btn-primary me-2" name="role" value="Editor">Sign in as Editor</button>
+    <button class="btn btn-secondary" name="role" value="Viewer">Sign in as Viewer</button>
+</form>

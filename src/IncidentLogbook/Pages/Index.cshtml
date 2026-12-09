@@ -1,0 +1,50 @@
+@page
+@model IndexModel
+@{ ViewData["Title"] = "Search incidents"; }
+<h1>Search incidents</h1>
+<form method="get" class="row g-3 mb-4">
+    <div class="col-md-4">
+        <label class="form-label" asp-for="InstitutionId">Institution</label>
+        <select class="form-select" asp-for="InstitutionId">
+            @for (var i = 0; i < Lookups.Institutions.Length; i++)
+            {
+                <option value="@(i + 1)">@Lookups.Institutions[i]</option>
+            }
+        </select>
+    </div>
+    <div class="col-md-3">
+        <label class="form-label" asp-for="From">From</label>
+        <input class="form-control" asp-for="From" />
+    </div>
+    <div class="col-md-3">
+        <label class="form-label" asp-for="To">To</label>
+        <input class="form-control" asp-for="To" />
+    </div>
+    <div class="col-md-2 align-self-end">
+        <button class="btn btn-primary w-100">Search</button>
+    </div>
+</form>
+<p role="status">@Model.Results.Count incidents shown (100 at most).</p>
+@if (Model.Results.Count > 0)
+{
+    <table class="table table-striped">
+        <caption>Search results, newest first</caption>
+        <thead>
+            <tr><th scope="col">Date</th><th scope="col">Category</th><th scope="col">Status</th><th scope="col">Summary</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var row in Model.Results)
+            {
+                <tr>
+                    <th scope="row">@row.OccurredOn.ToString("yyyy-MM-dd HH:mm")</th>
+                    <td>@row.Category</td>
+                    <td>@row.Status</td>
+                    <td>
+                        @if (User.IsInRole("Editor")) { <a asp-page="/Edit" asp-route-id="@row.IncidentId">@row.Summary</a> }
+                        else { @row.Summary }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

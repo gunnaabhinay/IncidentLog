@@ -1,0 +1,8 @@
+Institution,Category,OccurredOn,Status,Summary
+North Facility,Safety,2026-11-03 09:15:00,Open,Wet floor near entrance
+South Facility,Medical,2026-11-04 14:30:00,Closed,First aid given to staff member
+East Facility,Maintenance,2026-11-05 08:00:00,Open,Broken door handle
+Moon Facility,Safety,2026-11-06 10:00:00,Open,Unknown institution test row
+West Facility,Visitor,not-a-date,Closed,Bad date test row
+Central Facility,Safety,2026-11-07 11:45:00,Pending,Bad status test row
+North Facility,Medical,2026-11-08 16:20:00,Closed,

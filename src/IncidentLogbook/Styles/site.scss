@@ -1,0 +1,14 @@
+// Edit this file, then run: npx sass src/IncidentLogbook/Styles/site.scss src/IncidentLogbook/wwwroot/css/site.css
+$focus: #8a3ffc;
+$error: #a4000f;
+$link: #0a4fa8;
+
+a { color: $link; }
+a, button, input, select {
+  &:focus-visible { outline: 3px solid $focus !important; outline-offset: 2px; }
+}
+.skip-link {
+  position: absolute; left: -999px;
+  &:focus { left: 1rem; top: 1rem; background: #fff; padding: .5rem; z-index: 10; }
+}
+.field-error { color: $error; }

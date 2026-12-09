@@ -1,0 +1,12 @@
+# Builds the app and runs the accessibility tests on every push to main.
+trigger: [ main ]
+pool: { vmImage: ubuntu-latest }
+steps:
+- task: UseDotNet@2
+  inputs: { version: '10.x' }
+- script: dotnet build
+  displayName: Build
+- pwsh: ./tests/IncidentLogbook.Tests/bin/Debug/net10.0/playwright.ps1 install --with-deps chromium
+  displayName: Install test browser
+- script: dotnet test --no-build
+  displayName: Accessibility tests
