@@ -1,8 +1,36 @@
 <Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="DebugLocal" />
+    <BuildType Name="Development" />
+    <BuildType Name="Release" />
+  </Configurations>
+  <Folder Name="/etl/">
+    <Project Path="etl/IntegrationServ/IntegrationServ.dtproj" Type="c9674dcb-5085-4a16-b785-4c70dd1589bd">
+      <BuildType Project="Development" />
+      <Platform Project="?" />
+    </Project>
+  </Folder>
+  <Folder Name="/reports/">
+    <File Path="reports/IncidentDetail.rdl" />
+    <File Path="reports/MonthlySummary.rdl" />
+    <Project Path="ReportingProj/ReportingProj.rptproj">
+      <BuildType Solution="Development|*" Project="Release" />
+      <Deploy Solution="Debug|*" />
+      <Deploy Solution="Development|*" />
+      <Deploy Solution="Release|*" />
+    </Project>
+  </Folder>
   <Folder Name="/src/">
-    <Project Path="src/IncidentLog/IncidentLog.csproj" />
+    <Project Path="src/IncidentLog/IncidentLog.csproj">
+      <BuildType Solution="DebugLocal|*" Project="Debug" />
+      <BuildType Solution="Development|*" Project="Release" />
+    </Project>
   </Folder>
   <Folder Name="/tests/">
-    <Project Path="tests/IncidentLog.Tests/IncidentLog.Tests.csproj" />
+    <Project Path="tests/IncidentLog.Tests/IncidentLog.Tests.csproj">
+      <BuildType Solution="DebugLocal|*" Project="Debug" />
+      <BuildType Solution="Development|*" Project="Release" />
+    </Project>
   </Folder>
 </Solution>
