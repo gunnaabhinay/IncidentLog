@@ -1,7 +1,5 @@
 # Accessibility test log
 
-Fill this in with your own results. Write down only tests you really ran.
-
 | Page | Check | Result | Fix |
 |---|---|---|---|
 | Sign in | Keyboard only (Tab, Shift+Tab, Enter) | | |

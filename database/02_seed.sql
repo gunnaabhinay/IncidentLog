@@ -1,4 +1,4 @@
--- Adds made-up data. Never load real data into this project.
+-- Inserts sample data. All names and records are fictional.
 USE IncidentLog;
 GO
 INSERT dbo.Institution (Name) VALUES (N'North Facility'),(N'South Facility'),(N'East Facility'),(N'West Facility'),(N'Central Facility');

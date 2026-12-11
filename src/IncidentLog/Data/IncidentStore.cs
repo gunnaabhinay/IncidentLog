@@ -9,7 +9,7 @@ public interface IIncidentStore
     Task<int> SaveAsync(IncidentInput input, string user);
 }
 
-// Calls stored procedures with parameters, so user input is never glued into SQL text.
+// All database access goes through parameterized stored procedures.
 public class SqlIncidentStore(IConfiguration config) : IIncidentStore
 {
     private async Task<SqlCommand> CommandAsync(string procedure)
